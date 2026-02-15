@@ -1,0 +1,78 @@
+/* styles.css */
+
+#skribbl-helper-ui {
+  position: fixed;
+  direction: rtl;
+  top: 10px;
+  right: 10px;
+  width: 200px; /* Adjust as needed */
+  /* max-height: 80%; Removed from here */
+  /* overflow-y: auto; Removed from here */
+  background-color: rgba(0, 0, 0, 0.7); /* Slightly transparent background */
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 10px;
+  color: #eee; /* Light text color */
+  font-family: "Arial", sans-serif;
+  z-index: 10000; /* Ensure it's above other game elements */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  display: flex; /* Use flexbox for vertical layout */
+  flex-direction: column;
+}
+
+#skribbl-helper-ui h3 {
+  color: #fff;
+  font-size: 1.1em;
+  margin-top: 0;
+  margin-bottom: 10px;
+  text-align: center;
+  border-bottom: 1px solid #555;
+  padding-bottom: 5px;
+  flex-shrink: 0; /* Prevent title from shrinking */
+}
+
+.skribbl-helper-controls {
+  margin-bottom: 10px;
+  flex-shrink: 0; /* Prevent controls from shrinking */
+}
+
+.skribbl-helper-controls label {
+  display: flex;
+  align-items: center;
+  font-size: 0.9em;
+  cursor: pointer;
+}
+
+.skribbl-helper-controls input[type="checkbox"] {
+  margin-left: 5px; /* Adjust spacing for RTL */
+}
+
+.skribbl-matches-list-container {
+  overflow-y: auto; /* Make this container scrollable */
+  max-height: 250px; /* Adjust max height for the scrollable list as needed */
+  flex-grow: 1; /* Allow list container to grow and take available space */
+}
+
+#skribbl-matches-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skribbl-helper-match-item {
+  /* Changed from #skribbl-matches-list li */
+  padding: 5px 0;
+  border-bottom: 1px dashed #444;
+  font-size: 0.9em;
+  cursor: pointer; /* Indicate clickable item */
+  user-select: none; /* Prevent text selection on click */
+}
+
+.skribbl-helper-match-item:last-child {
+  border-bottom: none;
+}
+
+.skribbl-helper-match-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  /* cursor: default; Removed, now cursor: pointer; */
+}

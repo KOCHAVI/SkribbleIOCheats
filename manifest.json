@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Skribbl.io Helper",
+  "version": "1.0",
+  "description": "Helps you guess words in Skribbl.io by filtering a wordlist based on hints.",
+  "permissions": ["storage"],
+  "host_permissions": ["*://skribbl.io/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://skribbl.io/*"],
+      "js": [
+        "websocketCapture.js",
+        "wordlist.js",
+        "regexUtils.js",
+        "levenshtein.js",
+        "wordFilter.js",
+        "uiElements.js",
+        "uiUpdate.js",
+        "hintExtraction.js",
+        "observerSetup.js",
+        "wordCollector.js",
+        "chatObserver.js",
+        "mainExecution.js"
+      ],
+      "css": ["styles.css"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["injectedWebSocketHook.js"],
+      "matches": ["*://skribbl.io/*"]
+    }
+  ]
+}
